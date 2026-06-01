@@ -1,4 +1,4 @@
-{
+{"proxy": "http://localhost:3001",
   "name": "starter-cra-and-react",
   "version": "1.0.0",
   "private": true,
